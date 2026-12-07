@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rea-workbench"
+version = "0.1.0"
+description = "Local, evidence-backed static analysis for web, Python, and Android projects"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Dirichi Akujuobi Emmanuel" }]
+dependencies = []
+
+[project.scripts]
+rea-workbench = "rea_workbench.cli:main"
+
+[tool.setuptools]
+packages = ["rea_workbench"]
