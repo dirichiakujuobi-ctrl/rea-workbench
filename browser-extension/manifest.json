@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "REA Workbench Capture",
+  "version": "1.0.0",
+  "description": "Capture local visual and structure evidence from a page you may inspect.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "action": {
+    "default_title": "Capture this page with REA Workbench",
+    "default_popup": "popup.html"
+  }
+}
