@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REA Workbench Capture</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="mark">R</span><div><h1>REA Capture</h1><p>Page evidence, on your device</p></div></div>
+    <div class="notice"><strong>Use only on pages you own or may inspect.</strong><br>REA Capture records the rendered page state. It does not bypass access controls, read page source files, or collect form values.</div>
+    <label class="option"><input id="labels" type="checkbox" checked><span><strong>Include visible labels</strong><small>Headings, buttons, links and form labels</small></span></label>
+    <label class="option"><input id="screenshot" type="checkbox" checked><span><strong>Include a viewport screenshot</strong><small>Only the currently visible screen</small></span></label>
+    <button id="capture">Capture this open page</button>
+    <p id="status" role="status" aria-live="polite">Nothing is uploaded. You choose where to save the capture.</p>
+    <details><summary>What gets captured?</summary><p>Page title and URL without query strings or fragments, rendered layout boxes (including below the viewport), element names and classes, headings and control labels (if selected), links and loaded asset paths without query strings, viewport details, and an optional screenshot of the current screen. Passwords, typed values, cookies, browser storage, CSS-hidden elements, source code and network bodies are not collected.</p></details>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
